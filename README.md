@@ -62,7 +62,7 @@ A responsive website I built for a beauty salon in Sorocaba, Brazil.
 ### 🌎 Languages & Contact
 
 - 🇧🇷 **Portuguese:** Native
-- 🇺🇸 **English:** B2 | Duolingo Score: 102
+- 🇺🇸 **English:** B2 | Duolingo Score: 103
 
 [LinkedIn](https://www.linkedin.com/in/joaogomes6/)
 
